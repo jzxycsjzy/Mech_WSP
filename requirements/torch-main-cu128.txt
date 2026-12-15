@@ -1,0 +1,2 @@
+# Use --index-url https://download.pytorch.org/whl/cu128 with this file.
+torch==2.10.0+cu128

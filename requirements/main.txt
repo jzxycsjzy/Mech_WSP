@@ -1,0 +1,16 @@
+# Core versions observed in the active Transformers/LRP environment (2026-12-15).
+# Install the appropriate torch-main-*.txt first; vLLM belongs in a separate venv.
+transformers==4.57.6
+numpy==2.5.4
+openai==2.54.0
+safetensors==0.8.0
+absl-py==2.5.1
+langdetect==1.0.9
+nltk==3.10.4
+immutabledict==4.3.1
+jsonschema==4.26.0
+PyYAML==6.0.3
+github-copilot-sdk==1.0.2
+huggingface-hub==0.36.2
+tokenizers==0.22.2
+httpx==0.28.1

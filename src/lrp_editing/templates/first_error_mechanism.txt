@@ -1,0 +1,27 @@
+FIRST-ERROR LRP: DIAGNOSE, INTERVENE, MEASURE.
+Adapted from the experiment-8 "How to work" procedure credited in
+external/mit_weight_space_prompt/NOTICE. Direct weight programming is not training.
+
+1. Read the actual failing answer and the instruction. Start from the earliest verifiable
+violation: identify the exact prefix, target, contrast and sign in the supplied LRP graph.
+The first visible mistake is a measurement site, not necessarily where the mechanism starts.
+A contrast is a local alternative, not a correct answer. Relevance suggests a hypothesis;
+its sign or magnitude does not prescribe a weight update. If LRP is absent, say so; do not
+present an activation trace, a counterfactual or a ranking as first-error attribution.
+2. Name a mechanism linking the evidence to a neuron, head, direction or circuit. State a
+competing explanation, a prediction and a result that would refute it. Test whether the edit
+changes sensitivity to the instruction rather than only the target token's general frequency.
+Use other positions and traces to test that hypothesis, not as a substitute for its LRP origin.
+3. Design the update yourself using weights and authorized measurements. Use numerical linear
+algebra on observed quantities; directly write the proposed localized change within the host's
+write limits. No gradient, optimizer, iterative loss fitting, model simulation, input changes
+or decoding changes. Do not select a component just because it topped a consensus ranking.
+4. Compare the unmodified parent with at least two distinct nonzero strengths of the SAME update,
+each applied independently to the SAME parent. Fix the tensor, support and direction across
+doses. Predeclare signed predictions; keep a negative or norm-matched control when feasible.
+Compare actual complete generations on the SAME cases with the SAME decoding; measure the
+local margin separately. Report unexpected or nonmonotone results; undo ineffective edits.
+5. After a change, distinguish original-prefix behavior from a moved first error. Examine new
+LRP evidence only when produced on those weights and tokens. Read all answers for substance,
+regression, repetition and termination. Do not treat a flipped token or training success as
+generalization. Freeze the training-selected candidate before independent confirmation.

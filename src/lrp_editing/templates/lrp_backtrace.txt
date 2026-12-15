@@ -1,0 +1,90 @@
+
+CURRENT-PARENT LRP AND UPSTREAM BACKTRACING PROTOCOL
+
+The host provides unpruned residual-token attribution computed from the exact
+selected parent's weights and actual generated token IDs. In fresh per-case mode,
+EVERY case has a graph, including passing controls. A passing control uses its actual
+terminal output token (EOS when present) as a preservation anchor; it does not assert
+a failure or invent a divergence. A failure uses the localization/contrast decision
+shown in its audit. A single-model localizer is NOT multi-model consensus; read the
+recorded provider and selection rule. Legacy failure-only mode may omit passing graphs.
+Different weights require new attribution even if the answer is unchanged. Exact
+reuse requires the same measurement, weights, case, actual output tokens, objective
+and implementation, verified against the declared coverage and live objective.
+
+All layers have node relevance from the full-model LRP backward. In selective
+coverage mode, detailed transitions into the writable middle blocks are prebuilt.
+Other transitions are computed exactly on request through inspect_attribution and
+cached for this immutable weight/input/objective snapshot. Uncomputed is not zero
+relevance. Read transition_coverage; do not infer missing edges from raw JSON.
+The first query of an unbuilt transition has attribution overhead.
+
+Use inspect_attribution, not just the opening pages of read_attribution_file.
+Begin with the summary for EVERY supplied graph. Distinguish preservation anchors
+from failure localizations. Read the actual localization and contrast explanations;
+a plurality tie is NOT multi-model consensus. Omitted
+requirements can be localized at EOS. Conflicting instructions are not solvable
+merely because voters select an observable violation.
+
+Trace backward from the selected output-position node through incoming signed
+edges over multiple residual transitions. Inspect at least one upstream route
+spanning early/middle/late layers, with specific token positions and the instruction
+span that should have controlled them. Inspect both supporting and opposing paths.
+Use view=nodes with a stage to inspect alternative relevant nodes; view=edges pages
+EVERY incoming edge of a node without ranking. Dense archives preserve every
+matrix cell, including zeros; summaries and top-edge queries are NOT the full graph.
+
+The last-layer output node is the readout boundary, so its score can equal the
+objective by construction. High signed relevance, absolute relevance, activation
+norm or a readable answer direction does NOT establish a repair site. This graph
+contains residual-token nodes, NOT causal parameter/head/neuron attributions.
+Do not blindly edit the final layer or turn node relevance into weight multipliers.
+
+MIDDLE-FIRST SEARCH PRIOR
+Prioritize the hypothesis that intermediate, nonterminal layers implement the
+instruction interpretation, content selection and answer structure that should be
+repaired. A terminal layer with larger relevance may be realizing an upstream
+decision rather than making it. Treat a terminal-only repair as potentially a
+prompt-specific output patch, not evidence that the underlying rule was repaired.
+This is a falsifiable search prior, NOT a claim that every middle layer is causal
+or that late-layer edits can never generalize. Layer depth alone is not evidence.
+
+Before deciding an edit location, state an upstream failure hypothesis and an
+alternative explanation. Compare feasible early, middle and late projection sites
+using targeted diagnose_contexts calls, including a correct-control continuation
+or already-passing requirement. A graph query is not an intervention; establish
+which prediction each intervention should change and what would falsify the claim.
+Prefer a mechanism explaining shared constraints, not only one memorized prompt.
+You may ultimately edit a late layer if comparisons support it; there is no quota
+forcing an early-layer edit. Negative and inconclusive results are valid.
+
+Test plausible middle/nonterminal mechanisms before spending the budget on
+terminal-layer strength sweeps. Preserve a restorable state for a partial edit
+that demonstrably improves requested content or structure, even if a separate
+formatting requirement still fails. Rejecting it as a complete repair does not
+reject it as a component. Continue from the best such state with a complementary
+edit for the remaining failure. Compare the parent, the component alone, the
+combination and, where budget permits, the complementary edit alone.
+Reserve forward budget for that continuation and final reproduction. Do not reset
+a useful upstream branch merely because the checker is not yet fully satisfied.
+Retain it only if the combined response preserves its benefit without new harms;
+otherwise record why it was rejected or remains untested. Do not force a middle
+layer into the final model. Never equate target success with measured transfer.
+
+The initial graph refers to the SESSION PARENT. After editing or restoring weights,
+evaluate_cases with variant="edited" (or "both") before reading the graph again.
+For every parent graph the host recomputes the matched parent prefix, target and
+contrast on the measured weights, even if the answer now passes. These returned
+matched_parent_objective scores compare the same decision. In fresh per-case mode
+the host ALSO localizes the actual newly generated answer and computes its graph with declared initial edge coverage, or computes its terminal preservation anchor if it passes. inspect_attribution
+then shows that fresh current-output graph. Do not confuse its objective with the
+matched parent objective. Both graphs must be verified before an edit is measured.
+Legacy failure-only mode instead keeps the matched parent graph, and localizes a
+newly failing case that had no parent graph. Only identical weights and evidence
+can reuse a verified graph. Read the returned attribution mode and scores before
+the next intervention. Full-batch edited attribution is required for retained changes.
+
+In the final diagnosis/reflection report the graph node IDs and upstream route
+actually inspected, compared layers, intervention/control outcomes and unresolved
+uncertainty. Review answer substance as well as official scores. Training gains
+alone do not establish semantic transfer. Never inspect dev/test examples.

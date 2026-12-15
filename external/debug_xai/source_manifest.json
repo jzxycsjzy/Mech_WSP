@@ -1,0 +1,164 @@
+{
+  "schema": "debug-xai.source-manifest.v1",
+  "extracted_at_utc_date": "2026-11-07",
+  "source_root": "original_attnlrp",
+  "source_snapshot_date": "2026-07-31",
+  "source_git_commit": null,
+  "source_identity_note": "The original_attnlrp source tree is not identified by the AutoKernel Git commit. Individual original file hashes below identify this extraction.",
+  "original_migration_origins_from_source_readme": [
+    "MIFA/attnlrp_circuit/backend_insider",
+    "MIFA/lxt"
+  ],
+  "source_tree_modified": false,
+  "historical_attribution_records_copied_or_modified": false,
+  "files": [
+    {
+      "path": "upstream/backend_insider/__init__.py",
+      "source": "backend_insider/__init__.py",
+      "source_sha256": "45f2a546f05f314f8bb6a7fa00b35b67bdf874a3afc0b2eb7e40d829bc65242e",
+      "copied_sha256": "7187b7bd7220be6282c3c9936ead6b16c5accd8da9b675f30d8925874753cb5e",
+      "status": "modified",
+      "modification": "Remove implicit legacy model-manager import."
+    },
+    {
+      "path": "upstream/backend_insider/batch_config.py",
+      "source": "backend_insider/batch_config.py",
+      "source_sha256": "cf69d2162a408eaa1dbed8793bf49502fb34d96942cffed0447a08838de4d2d0",
+      "copied_sha256": "cf69d2162a408eaa1dbed8793bf49502fb34d96942cffed0447a08838de4d2d0",
+      "status": "byte_identical",
+      "modification": null
+    },
+    {
+      "path": "upstream/backend_insider/core.py",
+      "source": "backend_insider/core.py",
+      "source_sha256": "7a8e111601fb2bd36860193c60dcdfee82a6a24b5a767031dae04dc3787211f3",
+      "copied_sha256": "f752e451437eebf7eb659cabf27f9302376c7c08314156e9c508912ce5528fb5",
+      "status": "modified",
+      "modification": "Add optional positive batch_chunk_size and exact_input_ids overrides. Expose retain_graph=True on backward and input attribution for interactive compatibility; one-shot exports may pass False to release saved autograd buffers after the same LRP backward. Numerical operations are unchanged."
+    },
+    {
+      "path": "upstream/backend_insider/models/__init__.py",
+      "source": "backend_insider/models/__init__.py",
+      "source_sha256": "b51116ac45201585155c42649724dc5c0b12fa300920092bb81928e5e825cee5",
+      "copied_sha256": "c1908a7c08c2afe659c2d3ad1b045a6695570c5d5f06aad13bb9c663fa694b6e",
+      "status": "modified",
+      "modification": "Expose decomposition only; remove implicit manager and factory imports."
+    },
+    {
+      "path": "upstream/backend_insider/models/base.py",
+      "source": "backend_insider/models/base.py",
+      "source_sha256": "4732c43d38d137fdfc9bc53934e488a5f6fc823a28e50b0697ba580a530a51d2",
+      "copied_sha256": "4732c43d38d137fdfc9bc53934e488a5f6fc823a28e50b0697ba580a530a51d2",
+      "status": "byte_identical",
+      "modification": null
+    },
+    {
+      "path": "upstream/backend_insider/models/qwen.py",
+      "source": "backend_insider/models/qwen.py",
+      "source_sha256": "18b27541e9987c7846706a568bac0b0e7b805dc1aa254824529f231e9c48dc16",
+      "copied_sha256": "18b27541e9987c7846706a568bac0b0e7b805dc1aa254824529f231e9c48dc16",
+      "status": "byte_identical",
+      "modification": null
+    },
+    {
+      "path": "upstream/lxt/__init__.py",
+      "source": "vendor/lxt/__init__.py",
+      "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "copied_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "status": "byte_identical",
+      "modification": null
+    },
+    {
+      "path": "upstream/lxt/efficient/__init__.py",
+      "source": "vendor/lxt/efficient/__init__.py",
+      "source_sha256": "f7a6e30733ef1008bc7059d549ae56af1adeb086bcdac069636384adff1ac67c",
+      "copied_sha256": "94f90e5860c1215dbf713a831d85181783ca792ebdce2d66f26f1b29ff33cf04",
+      "status": "modified",
+      "modification": "Remove unused zennit/vision import."
+    },
+    {
+      "path": "upstream/lxt/efficient/core.py",
+      "source": "vendor/lxt/efficient/core.py",
+      "source_sha256": "8f4794526a106cf8a683e9f8315cb978c0c29468ed69e7582534360031254051",
+      "copied_sha256": "8f4794526a106cf8a683e9f8315cb978c0c29468ed69e7582534360031254051",
+      "status": "byte_identical",
+      "modification": null
+    },
+    {
+      "path": "upstream/lxt/efficient/models/__init__.py",
+      "source": "vendor/lxt/efficient/models/__init__.py",
+      "source_sha256": "dec3009a6fb5ea27eb3e3ba4f0d1a117cbeba1d6c6c69747b96f68c76af92883",
+      "copied_sha256": "a250b17467df16d7b6af48154b0e1fc6e78923a2849e3511fafabeece4b984b4",
+      "status": "modified",
+      "modification": "Replace eager imports of all model families with a lazy dense-Qwen3-only default map."
+    },
+    {
+      "path": "upstream/lxt/efficient/models/qwen3.py",
+      "source": "vendor/lxt/efficient/models/qwen3.py",
+      "source_sha256": "5e19d73e7b92adac821faf7d786f4b278d4f48f5f6fdc4aa340d99ae6fc0a1e5",
+      "copied_sha256": "5e19d73e7b92adac821faf7d786f4b278d4f48f5f6fdc4aa340d99ae6fc0a1e5",
+      "status": "byte_identical",
+      "modification": null
+    },
+    {
+      "path": "upstream/lxt/efficient/patches.py",
+      "source": "vendor/lxt/efficient/patches.py",
+      "source_sha256": "ed670924d136d611db9614479f4221e5388cce518f89b54617674494730a1534",
+      "copied_sha256": "ed670924d136d611db9614479f4221e5388cce518f89b54617674494730a1534",
+      "status": "byte_identical",
+      "modification": null
+    },
+    {
+      "path": "upstream/lxt/efficient/rules.py",
+      "source": "vendor/lxt/efficient/rules.py",
+      "source_sha256": "939842dbfc9013f6911516a7d0d892d24a6aac78640aca8290ba4aeea7eab0bc",
+      "copied_sha256": "939842dbfc9013f6911516a7d0d892d24a6aac78640aca8290ba4aeea7eab0bc",
+      "status": "byte_identical",
+      "modification": null
+    }
+  ],
+  "new_glue_not_from_upstream": [
+    "__init__.py",
+    "__main__.py",
+    "run.py",
+    "cli.py",
+    "adapter.py",
+    "requirements.txt",
+    "tests/test_adapter.py",
+    "source_manifest.json",
+    "LICENSES/NOTICE.md",
+    "../../docs/debug_xai_integration.md"
+  ],
+  "reviewed_but_not_copied": {
+    "backend_insider/circuit.py": "Its default thresholded NetworkX graph is replaced by a streaming full-matrix JSON exporter.",
+    "backend_insider/models/manager.py": "Replaced with explicit-device offline loading based on config.model_type rather than path-name heuristics.",
+    "backend_insider/app.py": "No FastAPI/frontend service is needed.",
+    "backend_insider/error_token_location.py": "The caller supplies actual observed prefix and candidate token texts; no remote error locator or paid API.",
+    "../attnlrp_triton": "Not needed for the pure-PyTorch CPU residual graph.",
+    "../attnlrp_evodag_feedback": "Sequence-level tool-name evidence/replay/perturbation integration is outside this single-next-token graph task."
+  },
+  "never_copied": [
+    "virtual environments",
+    "model weights",
+    "large datasets or historical attribution JSON",
+    "credentials, .env, tokens, private keys",
+    "launch scripts, web UI, API clients"
+  ],
+  "licenses": [
+    {
+      "component": "LXT",
+      "file": "LICENSES/LXT-Clear-BSD.txt",
+      "declared_in_original_headers": "Clear BSD",
+      "retrieved_from": "https://raw.githubusercontent.com/rachtibat/LRP-eXplains-Transformers/main/LICENSE",
+      "retrieved_at_utc_date": "2026-11-07",
+      "sha256": "13f9368b08f788304998ace1667d751fec4d6176f13abee634ac08aa2728c406",
+      "note": "The frozen subset lacked a standalone license file; this supplemental text comes from the public upstream URL referenced by its original headers. No local source was uploaded."
+    },
+    {
+      "component": "Debug-XAI/MIFA backend and local modifications",
+      "file": null,
+      "note": "No separate license was found in the copied frozen source tree. No blanket redistribution license is asserted for this integration."
+    }
+  ],
+  "publication_note": "Machine-specific source paths replaced with relative provenance labels; original file hashes retained."
+}

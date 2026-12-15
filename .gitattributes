@@ -1,0 +1,3 @@
+# Preserve frozen source/data bytes: provenance manifests hash the exact files.
+* -text
+*.sh text eol=lf

@@ -1,0 +1,94 @@
+{
+  "schema": "mech-wsp-manual21-provenance/v1",
+  "dataset": {
+    "name": "google/IFEval",
+    "url": "https://huggingface.co/datasets/google/IFEval",
+    "license": "Apache-2.0",
+    "source_url": "https://raw.githubusercontent.com/google-research/google-research/0eebfd403ba438bfd14cb70b9b24a7745c997083/instruction_following_eval/data/input_data.jsonl",
+    "source_revision": "0eebfd403ba438bfd14cb70b9b24a7745c997083",
+    "source_input_sha256": "67ffeee0fcb87c317c5b08a2de85557b4a7e96ada6178aa645b4954fe4b53d49",
+    "source_record_count": 541,
+    "source_bytes": 207111
+  },
+  "subset": {
+    "file": "input_data.jsonl",
+    "records": 21,
+    "fields": [
+      "key",
+      "prompt",
+      "instruction_id_list",
+      "kwargs"
+    ],
+    "sha256": "92d93e39b50c5956d0b885e28fbd48f19b5e39bccd09100476d8d7bfbd67da94",
+    "bytes": 9727,
+    "case_ids_in_file_order": [
+      1001,
+      1012,
+      1098,
+      1147,
+      1242,
+      1300,
+      1508,
+      1516,
+      152,
+      1580,
+      16,
+      1627,
+      1944,
+      1954,
+      301,
+      3204,
+      3256,
+      3272,
+      332,
+      337,
+      374
+    ],
+    "selection": "Existing project cases previously studied with manual attribution; selection was not randomized.",
+    "original_record_bytes_preserved": true
+  },
+  "annotations": {
+    "file": "annotations.jsonl",
+    "records": 21,
+    "sha256": "d8c20b957bf9f2919507fe44aa21e8618b872f155deea3d7f0d26e93390a2553",
+    "bytes": 10635,
+    "source_directory": "ifeval_attributions_21",
+    "source_checksum_file_sha256": "ec3c5a50c59db29ab4bbf8a06fac3964ce8fbf2b9d07251df86713a988ec1081",
+    "fields_preserved": {
+      "instruction_phrases": "Original l_instruction_phases strings; natural-language instruction spans, not instruction_id_list.",
+      "contrast_token_raw": "Original contrast_token string, including any surrounding quotation marks; not normalized or retokenized.",
+      "failure_prefix_char_count": "Python len(completion_before_err), in Unicode code points; not a token offset.",
+      "failure_prefix_sha256": "SHA-256 of the UTF-8 bytes of completion_before_err; the prefix text itself is omitted.",
+      "source_attribution_sha256": "SHA-256 of the complete original per-case attribution JSON."
+    },
+    "source_model": "Qwen/Qwen3-0.6B",
+    "source_dtype": "torch.float16",
+    "purpose": "Compact historical annotation evidence only; current editing recomputes LRP on the current weights.",
+    "license_note": "These are project annotations, not annotations distributed by Google; no separate annotation-license file was present in the source directory."
+  },
+  "license_file": {
+    "file": "LICENSE",
+    "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+    "applies_to": "Upstream IFEval data; Apache License 2.0 text retained."
+  },
+  "cohort_relationships": {
+    "early_evolution_20261107_20261110_train": "Same 21-case set; historical batch_size=3 implies seven batches per epoch.",
+    "typed_edit_v9_and_layer_study_20261202_train": "Different 21-case synthetic cohort; zero case-ID overlap. Its prompts and responses are not included.",
+    "fixed_162_test_overlap": [
+      337,
+      1001,
+      1098,
+      1147,
+      1516
+    ],
+    "evaluation_caution": "This historically inspected subset is not a blind test set. Preserve the published split protocol when rerunning experiments."
+  },
+  "excluded": [
+    "All full attribution graphs and node/edge arrays",
+    "All heatmaps, matrices, images and tensor/model weights",
+    "Historical completions, rendered chat prompts and top-k generated continuations",
+    "Other dataset prompts or answers, including the 379 training and 162 test collections",
+    "Source absolute paths, host identifiers and unfiltered migration manifests"
+  ],
+  "source_verification_timestamp": "2026-12-01T03:46:31.613414+00:00"
+}

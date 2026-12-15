@@ -1,0 +1,7 @@
+# Reference environment; choose an appropriate CPU/CUDA PyTorch wheel separately.
+# Do not pip-install another lxt: the required local fork is vendored here.
+torch==2.10.0
+transformers==4.57.3
+numpy==2.2.6
+# Historical standalone profile. For Mech_WSP use requirements/main.txt and
+# scripts/bootstrap.sh at the repository root; do not install this over it.

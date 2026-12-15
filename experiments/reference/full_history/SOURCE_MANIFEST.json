@@ -1,0 +1,44 @@
+{
+  "source_run": "qwen17_history_only_20261212",
+  "source_role": "historical campaign orchestration reference only",
+  "files": {
+    "detached.py": {
+      "sha256": "96691fc7e3bb8546f8ea6f6bf09d4f1be437423b0557669458032981fda8f72a",
+      "bytes": 11379,
+      "mode": "verbatim source, no runtime artifacts"
+    },
+    "controller.py": {
+      "sha256": "8117d48828832c3db8150cacb32ffa49b83c67886971cec1482a7b84b5dc9e04",
+      "bytes": 5170,
+      "mode": "verbatim source, no runtime artifacts"
+    },
+    "experiment.py": {
+      "sha256": "886bd95c12b515c0a3fd5de06eacffc5b178fe6b4e460884cbd7aee177aa694c",
+      "bytes": 10050,
+      "mode": "verbatim source, no runtime artifacts"
+    },
+    "configure.py": {
+      "sha256": "5b104a54e1a6d7376a4f6e12f078998c9f477a406990e6311f18b656095dbb06",
+      "bytes": 6521,
+      "mode": "verbatim source, no runtime artifacts"
+    },
+    "bootstrap_seed.py": {
+      "sha256": "e76e79802a4efcea258225d1ecca8ac3c150c9c188e94772b6f8c1166e9bfe08",
+      "bytes": 3232,
+      "mode": "verbatim source, no runtime artifacts"
+    },
+    "control/wall15min/case_wall_supervisor.py": {
+      "sha256": "0f243e46b1f932ae31efc87abc095cb9588f0bd558621a45f578ec67089e9ca4",
+      "bytes": 46690,
+      "mode": "verbatim source, no runtime artifacts"
+    },
+    "control/wall15min/test_case_wall_supervisor.py": {
+      "sha256": "af64b2c9c3e1bdee2a1a4978552fdc204713a878a11995007d5e46ac1bbe9eab",
+      "bytes": 36732,
+      "mode": "verbatim source, no runtime artifacts"
+    }
+  },
+  "weights_included": false,
+  "credentials_included": false,
+  "resume_helpers_included": false
+}

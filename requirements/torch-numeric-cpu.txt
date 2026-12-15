@@ -1,0 +1,4 @@
+# Observed numerical sandbox interpreter. CPU-only is required by the host.
+# 2.15.0 is a reproducibility pin, not an algorithmic minimum.
+# Use --index-url https://download.pytorch.org/whl/cpu with this file.
+torch==2.15.0+cpu

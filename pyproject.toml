@@ -1,0 +1,43 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "mech-wsp"
+version = "0.1.0"
+description = "Mechanism-guided model editing with current-parent Attn-LRP and AutoSaddler"
+readme = "README.md"
+requires-python = ">=3.12,<3.15"
+dependencies = [
+    "torch==2.10.0",
+    "transformers==4.57.6",
+    "numpy>=2.2.6,<3",
+    "openai>=1.68,<3",
+    "safetensors>=0.4",
+    "absl-py>=2",
+    "langdetect>=1.0.9",
+    "nltk>=3.9",
+    "immutabledict>=4",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8", "ruff>=0.9"]
+evolution = ["jsonschema>=4.23", "pyyaml>=6"]
+copilot = ["github-copilot-sdk==1.0.2"]
+
+[project.scripts]
+lrp-edit = "lrp_editing.cli:main"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/lrp_editing"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src", "."]
+
+[tool.ruff]
+line-length = 100
+target-version = "py312"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP"]

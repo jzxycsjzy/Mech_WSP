@@ -1,0 +1,19 @@
+Source: RikiyaT/lm_understand-logs and its contributors,
+"Sparks of Weight Space Programming: LLMs can understand and write neural network weights".
+Repository: https://github.com/RikiyaT/lm_understand-logs
+Commit: 4d09ba6d6a7e891dd8063974dfe81b3d78e3494f
+Original path: exp8_math/runs/p50c/turns/t001/prompt.txt
+Original prompt license: Creative Commons Attribution 4.0 International.
+License terms: https://creativecommons.org/licenses/by/4.0/legalcode
+The repository's original mixed-license notice is preserved in LICENSE.
+
+prompt.original.txt is an unchanged copy of the experiment-8 initial prompt.
+The modified version is src/lrp_editing/templates/mit_exp8_ifeval.txt.
+Changes are limited to the target architecture, IFEval evaluation and exposed-case
+setting, existing RPC tools, their budgets and activation coverage, and the
+session submission/persistence mechanics. The mathematical diagnostic guidance
+is retained where applicable; unavailable tools and nonexistent held-out data
+are not claimed. References to thinking are changed for thinking-disabled runs.
+The original exclusions on final norm, input/output embeddings and whole-tensor
+uniform scaling are retained and enforced by the mit_exp8 weight policy.
+This reuse does not imply endorsement by the original authors.

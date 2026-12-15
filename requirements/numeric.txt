@@ -1,0 +1,3 @@
+# The numeric worker requires only CPU Torch, NumPy and the standard library.
+# Do not install the main project here: its Torch requirement is different.
+numpy==2.5.4

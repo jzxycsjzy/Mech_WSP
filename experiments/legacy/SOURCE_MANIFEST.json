@@ -1,0 +1,408 @@
+{
+  "schema_version": 1,
+  "collected_at_utc": "2026-12-15T05:47:25.042466+00:00",
+  "source_root": "/data/rongyuan/lrp_model_editing",
+  "status": "historical_reference_source_not_current_runtime",
+  "content": "Exact original Python source bytes; excludes historical inputs, weights, configs and outputs.",
+  "files": [
+    {
+      "source": "runs/midlayer_study_20261202/study.py",
+      "destination": "experiments/legacy/midlayer_study_20261202/study.py",
+      "purpose": "Five layer-range arms without fresh per-case LRP, and paired summaries.",
+      "sha256": "e1769fb7d88c0c828bf8aa4e58f0383277b6749d1000fc3ed92d2f9673f56bcd",
+      "bytes": 13062
+    },
+    {
+      "source": "runs/midlayer_study_20261202/summarize.py",
+      "destination": "experiments/legacy/midlayer_study_20261202/summarize.py",
+      "purpose": "Five layer-range arms without fresh per-case LRP, and paired summaries.",
+      "sha256": "a0790498d0a1e380c2cba39f28848bf069b0ebd9f54a7976bb05a83801a6e6ae",
+      "bytes": 4663
+    },
+    {
+      "source": "runs/midlayer_study_20261202/test_study.py",
+      "destination": "experiments/legacy/midlayer_study_20261202/test_study.py",
+      "purpose": "Five layer-range arms without fresh per-case LRP, and paired summaries.",
+      "sha256": "43f3b1b2e1e81c88a0af1abf915e871db10fea0bcb48a2a0e783369fd134a3ad",
+      "bytes": 2542
+    },
+    {
+      "source": "runs/midlayer_lrp_study_20261202/study.py",
+      "destination": "experiments/legacy/midlayer_lrp_study_20261202/study.py",
+      "purpose": "Five layer-range arms with fresh per-case LRP, and localization validation.",
+      "sha256": "6cf2e148a50e6b777e030e71663a0f786eddb4050fa8b44e8d63c0a587d23705",
+      "bytes": 15053
+    },
+    {
+      "source": "runs/midlayer_lrp_study_20261202/summarize.py",
+      "destination": "experiments/legacy/midlayer_lrp_study_20261202/summarize.py",
+      "purpose": "Five layer-range arms with fresh per-case LRP, and localization validation.",
+      "sha256": "4eaf9248946a25bf95176b868c3c04af0648f55f9b5efc113dd9c0414e64a164",
+      "bytes": 4955
+    },
+    {
+      "source": "runs/midlayer_lrp_study_20261202/fresh_lrp_smoke.py",
+      "destination": "experiments/legacy/midlayer_lrp_study_20261202/fresh_lrp_smoke.py",
+      "purpose": "Five layer-range arms with fresh per-case LRP, and localization validation.",
+      "sha256": "c340299265f482aeee8c8f993fd790de04fa00e51a3db2c58f7dab5399dcadf0",
+      "bytes": 2839
+    },
+    {
+      "source": "runs/midlayer_lrp_study_20261202/test_localizer.py",
+      "destination": "experiments/legacy/midlayer_lrp_study_20261202/test_localizer.py",
+      "purpose": "Five layer-range arms with fresh per-case LRP, and localization validation.",
+      "sha256": "9ddf9014d363175a347fd6f48654cbec37fbf8463aea0215dba0b71cc1a16aad",
+      "bytes": 2377
+    },
+    {
+      "source": "runs/midlayer_lrp_study_20261202/test_measurements.py",
+      "destination": "experiments/legacy/midlayer_lrp_study_20261202/test_measurements.py",
+      "purpose": "Five layer-range arms with fresh per-case LRP, and localization validation.",
+      "sha256": "b90dae0c3c3c4dc50a63605d80d8a274c3a85261f3f7651e944882a72954686f",
+      "bytes": 2655
+    },
+    {
+      "source": "runs/midlayer_lrp_study_20261202/test_study.py",
+      "destination": "experiments/legacy/midlayer_lrp_study_20261202/test_study.py",
+      "purpose": "Five layer-range arms with fresh per-case LRP, and localization validation.",
+      "sha256": "6b3b0582c005a7c956a2d5feb708c28ad4db2a93ebfe50c7fb7eda7aa8acd3b1",
+      "bytes": 2865
+    },
+    {
+      "source": "runs/midlayer_epoch2_20261204/study.py",
+      "destination": "experiments/legacy/midlayer_epoch2_20261204/study.py",
+      "purpose": "Second-epoch warm start and LRP versus no-LRP comparisons.",
+      "sha256": "5bad0b2bc09245bc708dbd4f2eb271642cdee8416a4ecc88297ec0db92bf4911",
+      "bytes": 32074
+    },
+    {
+      "source": "runs/midlayer_epoch2_20261204/warm_start.py",
+      "destination": "experiments/legacy/midlayer_epoch2_20261204/warm_start.py",
+      "purpose": "Second-epoch warm start and LRP versus no-LRP comparisons.",
+      "sha256": "c488d3f04e325536db11d385ac8f186aab01f8501e86fdf17cf5041fc94ee6e1",
+      "bytes": 3569
+    },
+    {
+      "source": "runs/midlayer_epoch2_20261204/comparison.py",
+      "destination": "experiments/legacy/midlayer_epoch2_20261204/comparison.py",
+      "purpose": "Second-epoch warm start and LRP versus no-LRP comparisons.",
+      "sha256": "3b3da301f93b91f397dbdb10ef77b5db41d4167f14d56fb82ea8b6ed2cd4784d",
+      "bytes": 9367
+    },
+    {
+      "source": "runs/midlayer_epoch2_20261204/test_runner.py",
+      "destination": "experiments/legacy/midlayer_epoch2_20261204/test_runner.py",
+      "purpose": "Second-epoch warm start and LRP versus no-LRP comparisons.",
+      "sha256": "3079da0d51360082b3eca96f823ed698a6bdb857c10ecffd8ee99194b7c6a017",
+      "bytes": 17071
+    },
+    {
+      "source": "runs/midlayer_epoch2_20261204/test_warm_start.py",
+      "destination": "experiments/legacy/midlayer_epoch2_20261204/test_warm_start.py",
+      "purpose": "Second-epoch warm start and LRP versus no-LRP comparisons.",
+      "sha256": "4ce7e7b456ee19bfe05b24d78cb4790d8cfa6711c93cb9d5622adbdfb864e71f",
+      "bytes": 6474
+    },
+    {
+      "source": "runs/midlayer_epoch2_20261204/test_comparison.py",
+      "destination": "experiments/legacy/midlayer_epoch2_20261204/test_comparison.py",
+      "purpose": "Second-epoch warm start and LRP versus no-LRP comparisons.",
+      "sha256": "e320983cb86c2fdefd2ad46fe0f59e5ec82782a8096a2b48c62d4d1aec342f99",
+      "bytes": 2338
+    },
+    {
+      "source": "runs/middle3_full_ablation_20261203/runner.py",
+      "destination": "experiments/legacy/middle3_full_ablation_20261203/runner.py",
+      "purpose": "Middle-three-layer accepted-patch component ablation and evaluation.",
+      "sha256": "a59c93cd54b4fc1713e93832071f010aa93a51ac0c9347d5e776f254b5a996da",
+      "bytes": 39463
+    },
+    {
+      "source": "runs/middle3_full_ablation_20261203/summarize.py",
+      "destination": "experiments/legacy/middle3_full_ablation_20261203/summarize.py",
+      "purpose": "Middle-three-layer accepted-patch component ablation and evaluation.",
+      "sha256": "ffde788fb00f7c345673b96eeddd50e835fa53d0ac7f0fd2e64ecb8c69d27285",
+      "bytes": 11406
+    },
+    {
+      "source": "runs/middle3_full_ablation_20261203/supplement.py",
+      "destination": "experiments/legacy/middle3_full_ablation_20261203/supplement.py",
+      "purpose": "Middle-three-layer accepted-patch component ablation and evaluation.",
+      "sha256": "4a39a7aea48ba94fe919973e27a7c256498e805488dec6225140260bac101a88",
+      "bytes": 5066
+    },
+    {
+      "source": "runs/middle3_full_ablation_20261203/test_runner.py",
+      "destination": "experiments/legacy/middle3_full_ablation_20261203/test_runner.py",
+      "purpose": "Middle-three-layer accepted-patch component ablation and evaluation.",
+      "sha256": "964ec9c21ba93f8eb86819e977be40fbf72f6f4202a3f87b9cd1b5e6780fcc5a",
+      "bytes": 10793
+    },
+    {
+      "source": "runs/middle3_full_ablation_20261203/verify_download.py",
+      "destination": "experiments/legacy/middle3_full_ablation_20261203/verify_download.py",
+      "purpose": "Middle-three-layer accepted-patch component ablation and evaluation.",
+      "sha256": "efbb6a0eda899ab536073b6a51c4986186dd5015ecece71a72f2ba87c31399fe",
+      "bytes": 2221
+    },
+    {
+      "source": "runs/middle3_noise_baseline_20261204/build_controls.py",
+      "destination": "experiments/legacy/middle3_noise_baseline_20261204/build_controls.py",
+      "purpose": "Norm-matched Gaussian-factor controls, exact negation and paired evaluation.",
+      "sha256": "8eb835757fb48e73e487e8151d8705ed7379f3f8b8faebe164a398190ec9e258",
+      "bytes": 10762
+    },
+    {
+      "source": "runs/middle3_noise_baseline_20261204/runner.py",
+      "destination": "experiments/legacy/middle3_noise_baseline_20261204/runner.py",
+      "purpose": "Norm-matched Gaussian-factor controls, exact negation and paired evaluation.",
+      "sha256": "219a698b92d5096f3c76b0fba8cdd5304b7ef2f58662db5e8148f13b915f7d01",
+      "bytes": 49633
+    },
+    {
+      "source": "runs/middle3_noise_baseline_20261204/summarize.py",
+      "destination": "experiments/legacy/middle3_noise_baseline_20261204/summarize.py",
+      "purpose": "Norm-matched Gaussian-factor controls, exact negation and paired evaluation.",
+      "sha256": "a0d68b9eeb8434a59eefe8a4b6427871f9211de543bd88b1cb59bdd47b825670",
+      "bytes": 17108
+    },
+    {
+      "source": "runs/middle3_noise_baseline_20261204/test_controls.py",
+      "destination": "experiments/legacy/middle3_noise_baseline_20261204/test_controls.py",
+      "purpose": "Norm-matched Gaussian-factor controls, exact negation and paired evaluation.",
+      "sha256": "cfcf614ff58a15be6a34222372c52fa0daf6f613157b3d3a89ccc155d04b059b",
+      "bytes": 2987
+    },
+    {
+      "source": "runs/middle3_noise_baseline_20261204/test_runner.py",
+      "destination": "experiments/legacy/middle3_noise_baseline_20261204/test_runner.py",
+      "purpose": "Norm-matched Gaussian-factor controls, exact negation and paired evaluation.",
+      "sha256": "8f5e703190d09560c34d9223ade9c9d1617cb9a7de785be691d5c0c0f6cb323a",
+      "bytes": 19947
+    },
+    {
+      "source": "runs/middle3_noise_baseline_20261204/test_summary.py",
+      "destination": "experiments/legacy/middle3_noise_baseline_20261204/test_summary.py",
+      "purpose": "Norm-matched Gaussian-factor controls, exact negation and paired evaluation.",
+      "sha256": "492a9ce30e637280fabda6f900b660d43227ecc1824cbbdab9f3271de321a54a",
+      "bytes": 3040
+    },
+    {
+      "source": "runs/middle3_random_columns_20261204/build_controls.py",
+      "destination": "experiments/legacy/middle3_random_columns_20261204/build_controls.py",
+      "purpose": "Seeded matched-column-count patch relocation controls and paired evaluation.",
+      "sha256": "29cafb485d3202d0b75acaa752fb50ce32e47ad0a110aa473e68e556e6037b48",
+      "bytes": 11873
+    },
+    {
+      "source": "runs/middle3_random_columns_20261204/runner.py",
+      "destination": "experiments/legacy/middle3_random_columns_20261204/runner.py",
+      "purpose": "Seeded matched-column-count patch relocation controls and paired evaluation.",
+      "sha256": "e47b5af74dc1864651da56be3d7e1bfb663cc4150f282ac71cba01932cc825ff",
+      "bytes": 56592
+    },
+    {
+      "source": "runs/middle3_random_columns_20261204/summarize.py",
+      "destination": "experiments/legacy/middle3_random_columns_20261204/summarize.py",
+      "purpose": "Seeded matched-column-count patch relocation controls and paired evaluation.",
+      "sha256": "75cc4ed63d5066c2554b183f0ac4b9a5808e323115366723831918bec7744cc8",
+      "bytes": 18759
+    },
+    {
+      "source": "runs/middle3_random_columns_20261204/test_controls.py",
+      "destination": "experiments/legacy/middle3_random_columns_20261204/test_controls.py",
+      "purpose": "Seeded matched-column-count patch relocation controls and paired evaluation.",
+      "sha256": "1c47237acd482d30d5e3b6a1cc332bd98d8a0de05f6c6fff38e30c1c48fcba8d",
+      "bytes": 5552
+    },
+    {
+      "source": "runs/middle3_random_columns_20261204/test_runner.py",
+      "destination": "experiments/legacy/middle3_random_columns_20261204/test_runner.py",
+      "purpose": "Seeded matched-column-count patch relocation controls and paired evaluation.",
+      "sha256": "95d3a49703ca9bac169e6cfb4540dd08180a2ec9550242ba02e0bbd2b6a3445f",
+      "bytes": 26010
+    },
+    {
+      "source": "runs/middle3_random_columns_20261204/test_summary.py",
+      "destination": "experiments/legacy/middle3_random_columns_20261204/test_summary.py",
+      "purpose": "Seeded matched-column-count patch relocation controls and paired evaluation.",
+      "sha256": "3610d51f20be4c7bda568adc03e1132837641861c2cb99427e9f6031ed26ae3b",
+      "bytes": 5076
+    },
+    {
+      "source": "runs/middle3_random_columns_20261204/verify_controls_remote.py",
+      "destination": "experiments/legacy/middle3_random_columns_20261204/verify_controls_remote.py",
+      "purpose": "Seeded matched-column-count patch relocation controls and paired evaluation.",
+      "sha256": "46b1670bde6386c6f19323f1d7a8d8f146933ae8c933a46c2bdf343accfac711",
+      "bytes": 5449
+    },
+    {
+      "source": "runs/lrp_evidence_20261108/study.py",
+      "destination": "experiments/legacy/lrp_evidence_20261108/study.py",
+      "purpose": "Attribution, matched-transfer, cross-case, objective and replication analyses.",
+      "sha256": "16115f44e3a5d4bbdc4d577d17288a32cd10a125665c19217cffe4e1c7094e67",
+      "bytes": 22230
+    },
+    {
+      "source": "runs/lrp_evidence_20261108/attribute_1001.py",
+      "destination": "experiments/legacy/lrp_evidence_20261108/attribute_1001.py",
+      "purpose": "Attribution, matched-transfer, cross-case, objective and replication analyses.",
+      "sha256": "d8b2eacb504337b6b67c46a47a55c7bd0d7683506028abba927bc7cd58aae590",
+      "bytes": 2548
+    },
+    {
+      "source": "runs/lrp_evidence_20261108/fixed_transfer.py",
+      "destination": "experiments/legacy/lrp_evidence_20261108/fixed_transfer.py",
+      "purpose": "Attribution, matched-transfer, cross-case, objective and replication analyses.",
+      "sha256": "7d53b7ca3759e2aff5a44b6cbe58fcc2bde7dc4f07222b2aa930ee6ea30dc7e9",
+      "bytes": 8608
+    },
+    {
+      "source": "runs/lrp_evidence_20261108/matched_transfer.py",
+      "destination": "experiments/legacy/lrp_evidence_20261108/matched_transfer.py",
+      "purpose": "Attribution, matched-transfer, cross-case, objective and replication analyses.",
+      "sha256": "d855cd514f3a9bf4c0b7fdf198ee1fe417ce01434d0c9ae221d92f3d9a95479c",
+      "bytes": 12382
+    },
+    {
+      "source": "runs/lrp_evidence_20261108/crosscase.py",
+      "destination": "experiments/legacy/lrp_evidence_20261108/crosscase.py",
+      "purpose": "Attribution, matched-transfer, cross-case, objective and replication analyses.",
+      "sha256": "7df79938c9547c620fcfc3c0efcc114ba203d55ad49c1f96b2827ae3a7f50f2a",
+      "bytes": 8898
+    },
+    {
+      "source": "runs/lrp_evidence_20261108/audit_transfer.py",
+      "destination": "experiments/legacy/lrp_evidence_20261108/audit_transfer.py",
+      "purpose": "Attribution, matched-transfer, cross-case, objective and replication analyses.",
+      "sha256": "f66aa06aff5f8af70a46b6c2aff66ad22ed2843d4a14078158e7925b9eea77aa",
+      "bytes": 8955
+    },
+    {
+      "source": "runs/lrp_evidence_20261108/parameter_statistics.py",
+      "destination": "experiments/legacy/lrp_evidence_20261108/parameter_statistics.py",
+      "purpose": "Attribution, matched-transfer, cross-case, objective and replication analyses.",
+      "sha256": "615b5a326f28c57f926ccad7f1a567126e4f1c58807e876245164e36c4742c80",
+      "bytes": 23871
+    },
+    {
+      "source": "runs/lrp_evidence_20261108/validate_context.py",
+      "destination": "experiments/legacy/lrp_evidence_20261108/validate_context.py",
+      "purpose": "Attribution, matched-transfer, cross-case, objective and replication analyses.",
+      "sha256": "ddf85b8f9dd465e05a482fe76d11118fd41808f4dcd4ad0559f925712be5dae2",
+      "bytes": 4444
+    },
+    {
+      "source": "runs/lrp_evidence_20261108/verify_objective_recipe.py",
+      "destination": "experiments/legacy/lrp_evidence_20261108/verify_objective_recipe.py",
+      "purpose": "Attribution, matched-transfer, cross-case, objective and replication analyses.",
+      "sha256": "d5799f76d2b54412ca4ac4a04e8885a70e806ce1d606496f17ef49bf404d7944",
+      "bytes": 3502
+    },
+    {
+      "source": "runs/lrp_evidence_20261108/setup_context_study.py",
+      "destination": "experiments/legacy/lrp_evidence_20261108/setup_context_study.py",
+      "purpose": "Attribution, matched-transfer, cross-case, objective and replication analyses.",
+      "sha256": "95de316ffc8ae6653faa9d738b29ebd7539e749eba9d8ecf60d8ecf5f6cdfd66",
+      "bytes": 6373
+    },
+    {
+      "source": "runs/lrp_evidence_20261108/setup_objective_study.py",
+      "destination": "experiments/legacy/lrp_evidence_20261108/setup_objective_study.py",
+      "purpose": "Attribution, matched-transfer, cross-case, objective and replication analyses.",
+      "sha256": "944545ec0a018b83aead92d2f1e736fa04b276dfa78463d38067c38c9c54f01d",
+      "bytes": 5745
+    },
+    {
+      "source": "runs/lrp_evidence_20261108/setup_replications.py",
+      "destination": "experiments/legacy/lrp_evidence_20261108/setup_replications.py",
+      "purpose": "Attribution, matched-transfer, cross-case, objective and replication analyses.",
+      "sha256": "d8aa1418c58c875667baf1cfa310c2d85292f6e9775077dedb49d885095873e2",
+      "bytes": 4210
+    },
+    {
+      "source": "runs/lrp_evidence_20261108/finalize.py",
+      "destination": "experiments/legacy/lrp_evidence_20261108/finalize.py",
+      "purpose": "Attribution, matched-transfer, cross-case, objective and replication analyses.",
+      "sha256": "84f32b7d5ac835ee70904a6ec3076a7bb0f67a7573dc5ca56ab945a4a44eb5fb",
+      "bytes": 12715
+    },
+    {
+      "source": "runs/ifeval_typed_edit_v9/typed_edit.py",
+      "destination": "experiments/legacy/ifeval_typed_edit_v9/typed_edit.py",
+      "purpose": "Historical typed-edit experimental entry point.",
+      "sha256": "53cfc16df57b4e05528877594020da9d95ceab68ec96e549f6609be4c0f56daa",
+      "bytes": 8421
+    },
+    {
+      "source": "runs/qwen17_shared_tf_lrp_20261209/experiment.py",
+      "destination": "experiments/legacy/qwen17_shared_tf_lrp_20261209/experiment.py",
+      "purpose": "Shared Transformers generation/LRP migration and GPU validation reference.",
+      "sha256": "6e3f0ed3c7427a570299a170b474993bb1cab3d4a547febc4539542766ad976d",
+      "bytes": 25116
+    },
+    {
+      "source": "runs/qwen17_shared_tf_lrp_20261209/build_data.py",
+      "destination": "experiments/legacy/qwen17_shared_tf_lrp_20261209/build_data.py",
+      "purpose": "Shared Transformers generation/LRP migration and GPU validation reference.",
+      "sha256": "21e52b675a4fbfa502dfe7d3e85545852db6b14b67be5cd1f6496a4e6e9eb28a",
+      "bytes": 14487
+    },
+    {
+      "source": "runs/qwen17_shared_tf_lrp_20261209/gpu_validate.py",
+      "destination": "experiments/legacy/qwen17_shared_tf_lrp_20261209/gpu_validate.py",
+      "purpose": "Shared Transformers generation/LRP migration and GPU validation reference.",
+      "sha256": "e281c451d019b9939e6ed85214841bfa2fc07caea3c90d0e21ead6991d27aa40",
+      "bytes": 3226
+    },
+    {
+      "source": "runs/qwen17_shared_tf_lrp_20261209/shared_gpu_validate.py",
+      "destination": "experiments/legacy/qwen17_shared_tf_lrp_20261209/shared_gpu_validate.py",
+      "purpose": "Shared Transformers generation/LRP migration and GPU validation reference.",
+      "sha256": "4c5249afa51732bac63413b427695f17f1fb6cf9498d621837feb66b1994c87a",
+      "bytes": 12689
+    },
+    {
+      "source": "runs/qwen17_shared_tf_lrp_20261209/test_build_data.py",
+      "destination": "experiments/legacy/qwen17_shared_tf_lrp_20261209/test_build_data.py",
+      "purpose": "Shared Transformers generation/LRP migration and GPU validation reference.",
+      "sha256": "8df5595c047a2f57cb430f07a338a7f150342a49320fdd04f4880549d2b9496e",
+      "bytes": 7008
+    },
+    {
+      "source": "runs/qwen17_shared_tf_lrp_20261209/test_shared_migration.py",
+      "destination": "experiments/legacy/qwen17_shared_tf_lrp_20261209/test_shared_migration.py",
+      "purpose": "Shared Transformers generation/LRP migration and GPU validation reference.",
+      "sha256": "741090b8f7c19789c624eb981f2509aeb348ac72d96eb642a54ae82040e3bf8c",
+      "bytes": 7380
+    },
+    {
+      "source": "runs/qwen17_phase2_test_20261210/test_checkpoint.py",
+      "destination": "experiments/legacy/qwen17_phase2_test_20261210/test_checkpoint.py",
+      "purpose": "Historical standalone accepted-checkpoint TEST evaluator.",
+      "sha256": "ba00a795ab9ee69fc4e20a2f24b11b4ae74e7dfe28c5c3c64c8543363446648c",
+      "bytes": 28518
+    },
+    {
+      "source": "src/lrp_editing/batch_experiment.py",
+      "destination": "experiments/legacy/source_root/src/lrp_editing/batch_experiment.py",
+      "purpose": "Historical batch experiment entry point, superseded by canonical evolution code.",
+      "sha256": "20e03e2af952593f83bd86a67425e4c30cc0e04c37dd5d28d80930cdf93735fc",
+      "bytes": 16554
+    },
+    {
+      "source": "src/lrp_editing/evolution/objective_selector.py",
+      "destination": "experiments/legacy/source_root/src/lrp_editing/evolution/objective_selector.py",
+      "purpose": "Historical objective selection, may require omitted voting/cloudgpt integrations.",
+      "sha256": "0abb324e2a6bf6072163fa44c3331584c62e0cfdb6c2d4a28516830ab68ef61a",
+      "bytes": 12494
+    },
+    {
+      "source": "src/lrp_editing/evolution/study.py",
+      "destination": "experiments/legacy/source_root/src/lrp_editing/evolution/study.py",
+      "purpose": "Historical evolution study entry point, not the current canonical implementation.",
+      "sha256": "edeff202a5016539a57116fe78159473ab6d28194ce30ca1080a63ac0a34308e",
+      "bytes": 12491
+    }
+  ]
+}

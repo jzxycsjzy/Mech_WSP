@@ -1,0 +1,44 @@
+{
+  "schema": "mech-wsp-handoff-changes/v1",
+  "source_files": 175,
+  "unchanged_source_files": 168,
+  "changes": [
+    {
+      "file": "external/debug_xai/lazy_graph.py",
+      "source_sha256": "9d21e2f2eb8c941a6331f637df6ab74101c85fbba4038c6dbfbcb822d22f1a56",
+      "handoff_sha256": "61a8ec89c179fa63de23569ba4ff2771a712c0a3bba5341a2efb42e3699a7228"
+    },
+    {
+      "file": "external/debug_xai/requirements.txt",
+      "source_sha256": "a795066925837f11f8d95a0a8c6dd81b0408c11dc0d50a6a83570fc768112a5f",
+      "handoff_sha256": "33ac6568ff9b1067a40be018f6551bfdcd33e5263382f4dfde85c8e9e4b066bb"
+    },
+    {
+      "file": "pyproject.toml",
+      "source_sha256": "52150fae9a1500917ed368008357f6cb8c6b5670e0eff71ba146513ba2180b38",
+      "handoff_sha256": "39005036e1f97a97d804e453ec52e343f8c3bd4e542baeada7eea07881ab6fe5"
+    },
+    {
+      "file": "src/lrp_editing/vllm_client.py",
+      "source_sha256": "21e1e294e64b024abe15ce17a705b7324c60b1ae876e8dcebf2148d69614164c",
+      "handoff_sha256": "765d7c9229aeefda4c4c644c95391f84ca42ae3fcf614e6db037f2c0cf24e7bf"
+    },
+    {
+      "file": "tests/graph_equivalence_preflight.py",
+      "source_sha256": "fe67d939a43f330097f7f712b4ddf0d10f88d6a3e89aa6f8277a7d95ec34bd2c",
+      "handoff_sha256": "885450367e1f2f286ca8f77125e916dc338ba2c971f71f9810e79fed75e89df9"
+    },
+    {
+      "file": "tests/test_continuation_graph_audit.py",
+      "source_sha256": "061717a564244dd8da0d917cc0336084170d1622ccd174936682174789d2646b",
+      "handoff_sha256": "8871707159a27d9b39b00a9a44645c6bc7ea841b531858fc21dff7c597da2c0e"
+    },
+    {
+      "file": "tests/test_official_ifeval.py",
+      "source_sha256": "e819c75f3aa29e15ae55f18a9fe9a61302038b1e4311cc96d4f8ca4aa7cc1ad2",
+      "handoff_sha256": "cdbce2aa26de8341b18849a0869fa728ff122822f5545c5512c30bae7e8d405d"
+    }
+  ],
+  "reason": "Portable project root and package/environment pins; test paths now resolve within the handoff; old GPU preflight requires an explicit historical root; historical dependency profile is labelled. No editing or acceptance policy changed.",
+  "line_endings": "Original source/data bytes preserved via .gitattributes to retain provenance hashes."
+}
